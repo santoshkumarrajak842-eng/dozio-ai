@@ -48,7 +48,7 @@ export default function ContentStudio() {
     setCopied(false);
 
     try {
-      const response = await fetch("http://localhost:5000/api/message", {
+      const response = await fetch("https://dozio-ai.onrender.com/api/message", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
